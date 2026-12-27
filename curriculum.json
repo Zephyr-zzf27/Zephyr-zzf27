@@ -1,0 +1,16 @@
+{
+  "owner": "Zephyr-zzf27",
+  "name": "Zefeng Zhang",
+  "name_zh": "张泽峰",
+  "email": "3526575431@qq.com",
+  "university": "Harbin Engineering University",
+  "major": "Nuclear Engineering and Nuclear Technology (2025)",
+  "homepage": "https://zephyr-zzf27.github.io/",
+  "repositories": [
+    "reactor-physics-atlas",
+    "neutron-montecarlo-lab",
+    "pwr-thermohydraulics-sim",
+    "radiation-shielding-kit",
+    "mathnote"
+  ]
+}
