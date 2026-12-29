@@ -101,9 +101,9 @@ def render_plate(theme="light"):
     <text x="266" y="60" fill="{ink3}" font-family="Georgia,'Songti SC',serif" font-size="18" font-weight="400">张泽峰</text>
     <text x="40" y="88" fill="{ink2}" font-family="Inter,'Microsoft YaHei',system-ui,sans-serif" font-size="13.2">Nuclear Engineering &amp; Computational Physics · Harbin Engineering University</text>
     <line x1="40" y1="106" x2="500" y2="106" stroke="{border}" stroke-width="1"/>
-    <text x="40" y="130" fill="{accent}" font-family="JetBrains Mono,Consolas,monospace" font-size="11.2" font-weight="600">FLAGSHIP · ANL-7416 IAEA-2D/3D (+2.68 pcm) · HEU Marine IPWR Digital Twin</text>
-    <text x="40" y="152" fill="{terra}" font-family="JetBrains Mono,Consolas,monospace" font-size="11" font-weight="600">SPINE    · 01 ∮ → 02 σ → 03 ∇² → 04 Ω → 05 ∂T → 06 μ → 07 ⇌ → 01 ∮</text>
-    <text x="40" y="174" fill="{pine}" font-family="JetBrains Mono,Consolas,monospace" font-size="10.5">VERIFIED · 9 Repositories · 187 Unit Tests · 115 Bilingual Monographs (EN/ZH)</text>
+    <text x="40" y="130" fill="{accent}" font-family="JetBrains Mono,Consolas,monospace" font-size="11.2" font-weight="600">WORKS · IAEA-2D/3D Diffusion (+2.68 pcm) · Marine IPWR Rolling</text>
+    <text x="40" y="152" fill="{terra}" font-family="JetBrains Mono,Consolas,monospace" font-size="11" font-weight="600">LOOP  · 01 ∮ → 02 σ → 03 ∇² → 04 Ω → 05 ∂T → 06 μ → 07 ⇌ → 01 ∮</text>
+    <text x="40" y="174" fill="{pine}" font-family="JetBrains Mono,Consolas,monospace" font-size="10.5">TESTS · 9 Repositories · 187 Unit Tests · 115 Monographs (EN/ZH)</text>
     <text x="40" y="198" fill="{ink3}" font-family="JetBrains Mono,Consolas,monospace" font-size="10.5">zephyr-zzf27.github.io</text>
   </g>
   <rect x="0.5" y="0.5" width="{W-1}" height="{H-1}" rx="10" fill="none" stroke="{border}" stroke-width="1"/>
