@@ -2,15 +2,22 @@
   "owner": "Zephyr-zzf27",
   "name": "Zefeng Zhang",
   "name_zh": "张泽峰",
-  "email": "3526575431@qq.com",
-  "university": "Harbin Engineering University",
-  "major": "Nuclear Engineering and Nuclear Technology (2025)",
-  "homepage": "https://zephyr-zzf27.github.io/",
+  "affiliation": "College of Nuclear Science and Technology, Harbin Engineering University",
+  "flagships": [
+    "iaea-3d-benchmark-solver",
+    "marine-smr-digital-twin",
+    "reactor-multiphysics-control",
+    "neutron-montecarlo-lab"
+  ],
   "repositories": [
+    "mathematical-physics-map",
+    "nuclear-physics-data",
     "reactor-physics-atlas",
     "neutron-montecarlo-lab",
     "pwr-thermohydraulics-sim",
     "radiation-shielding-kit",
-    "mathematical-physics-map"
+    "reactor-multiphysics-control",
+    "iaea-3d-benchmark-solver",
+    "marine-smr-digital-twin"
   ]
 }
